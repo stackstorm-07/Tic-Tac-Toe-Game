@@ -6,13 +6,13 @@ A simple and interactive **Tic-Tac-Toe** game built using **HTML, CSS, and JavaS
 
 ## Features
 
-- 🎯 Two-player gameplay (X and O)
-- 🏆 Automatic winner detection
-- 🤝 Draw detection
-- 🔄 Reset Game functionality
-- 🆕 New Game option
-- 📱 Responsive design
-- 💻 Clean and beginner-friendly code
+- Two-player gameplay (X and O)
+- Automatic winner detection
+- Draw detection
+- Reset Game functionality
+- New Game option
+- Responsive design
+- Clean and beginner-friendly code
 
 ---
 
